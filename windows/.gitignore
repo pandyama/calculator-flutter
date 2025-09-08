@@ -1,0 +1,36 @@
+# Generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.idea/
+.vscode/
+build/
+*.iml
+*.lock
+android/.gradle/
+android/app/build/
+ios/Runner.xcworkspace/
+ios/Runner.xcodeproj/project.xcworkspace/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
+web/
+# FVM files (if using Flutter Version Management)
+.fvm/flutter_sdk/
+.fvm/fvm_config.json # Consider including if you want to enforce a specific FVM version for the team
+# Local configuration files
+.env
+.env.example # Optional: if you provide an example file for environment variables
+# Platform-specific files
+android/local.properties
+android/key.properties
+# macOS specific files
+.DS_Store
+# VS Code specific files
+.vscode/
+# IntelliJ/Android Studio specific files
+.idea/
+# Other
+pubspec.lock # Generally recommended to commit this, but some prefer to ignore it.
